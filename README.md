@@ -1,7 +1,8 @@
 # Semantic Forcing 微型复现（单机 Apple Silicon）
 
 论文：**Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation**  
-arXiv：<https://arxiv.org/pdf/2611.41909>
+arXiv：<https://arxiv.org/pdf/2611.41909>  
+仓库：<https://github.com/zhangjianbang-nb/semantic-forcing-repro>
 
 本仓库是论文的**独立微型复现**：没有参考官方源码，只依据论文正文与附录实现算法结构；所有模型、数据、训练规模都缩小到可在单台 Mac（MPS）上完整跑通、检查与复现。
 
