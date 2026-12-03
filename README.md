@@ -134,6 +134,6 @@ docs/
 
 ## 声明
 
-- 未查看官方实现；论文中未写明的细节在 `docs/design_notes.md` 中显式记录为假设。
+- 2026-12-04 核查官方仓库 `KlingAIResearch/Semantic-Forcing`：`main` 仅有 README 与 `.gitignore`，未发布代码/数据/权重，无法逐行对照；论文规格与本复现的差异见 `docs/official_comparison.md`。论文中未写明的细节在 `docs/design_notes.md` 中显式记录为假设。
 - 所有训练/评测命令均可复现；随机种子固定。
 - 可视化交付前已人工查看 `demo/comparison.png`（见 `docs/verification.md` 的视觉验收记录）。
