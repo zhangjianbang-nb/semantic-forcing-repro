@@ -1,0 +1,17 @@
+{
+  "instructions": [
+    "an orange ball appears in the center",
+    "a yellow cube appears in the center",
+    "an orange ball bounces across the scene"
+  ],
+  "captions": [
+    "[Overall] an orange ball appears in the center. [Subject 1] an orange ball, last seen near the center, appears. [Environment] a plain white room. [Camera] Unspecified.",
+    "[Overall] a yellow cube appears in the center. [Subject 1] a yellow cube, last seen near the center, appears. [Environment] a plain white room. [Camera] Unspecified.",
+    "[Overall] an orange ball bounces across the scene. [Subject 1] an orange ball, last seen near the orange ball, bounces. [Environment] a plain white room. [Camera] Unspecified."
+  ],
+  "reasonings": [
+    "",
+    "",
+    "The orange ball continues from the previous state. It then bounces. No new subject appears."
+  ]
+}

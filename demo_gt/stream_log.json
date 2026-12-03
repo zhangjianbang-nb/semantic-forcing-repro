@@ -1,0 +1,50 @@
+[
+  {
+    "event": 0,
+    "chunk": 0,
+    "instruction": "an orange ball appears in the center",
+    "rewritten": "[Overall] an orange ball appears in the center. [Subject 1] an orange ball, orange ball. an orange ball appears in the center. [Environment] the center. [Camera] Unspecified.",
+    "reasoning": "",
+    "retrieved": null
+  },
+  {
+    "event": 0,
+    "chunk": 1,
+    "instruction": "an orange ball appears in the center",
+    "rewritten": "[Overall] an orange ball appears in the center. [Subject 1] an orange ball, orange ball. an orange ball appears in the center. [Environment] the center. [Camera] Unspecified.",
+    "reasoning": "",
+    "retrieved": null
+  },
+  {
+    "event": 1,
+    "chunk": 0,
+    "instruction": "a yellow cube appears in the center",
+    "rewritten": "[Overall] a yellow cube appears in the center. [Subject 1] an orange ball, orange ball. an orange ball appears in the center. [Subject 2] a yellow cube, yellow cube. a yellow cube appears in the center. [Environment] the center. [Camera] Unspecified.",
+    "reasoning": "",
+    "retrieved": null
+  },
+  {
+    "event": 1,
+    "chunk": 1,
+    "instruction": "a yellow cube appears in the center",
+    "rewritten": "[Overall] a yellow cube appears in the center. [Subject 1] an orange ball, orange ball. an orange ball appears in the center. [Subject 2] a yellow cube, yellow cube. a yellow cube appears in the center. [Environment] the center. [Camera] Unspecified.",
+    "reasoning": "",
+    "retrieved": null
+  },
+  {
+    "event": 2,
+    "chunk": 0,
+    "instruction": "an orange ball bounces across the scene",
+    "rewritten": "[Overall] an orange ball bounces across the scene. [Subject 1] an orange ball, orange ball. an orange ball bounces across the scene. [Subject 2] a yellow cube, yellow cube. a yellow cube appears in the center. [Environment] the center. [Camera] Unspecified.",
+    "reasoning": "",
+    "retrieved": null
+  },
+  {
+    "event": 2,
+    "chunk": 1,
+    "instruction": "an orange ball bounces across the scene",
+    "rewritten": "[Overall] an orange ball bounces across the scene. [Subject 1] an orange ball, orange ball. an orange ball bounces across the scene. [Subject 2] a yellow cube, yellow cube. a yellow cube appears in the center. [Environment] the center. [Camera] Unspecified.",
+    "reasoning": "",
+    "retrieved": 1
+  }
+]

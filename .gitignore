@@ -1,0 +1,11 @@
+runs/
+__pycache__/
+*.pyc
+.pytest_cache/
+demo/frames.npy
+demo/tokenizer_recon.png
+demo/teacher_*.png
+demo/overfit*.png
+demo/overfit5k*.png
+
+/paper*
